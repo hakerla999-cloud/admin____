@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{  
+    background-color: rgba(0, 0, 0, 0.916)
+ }
+
+ .iphon{
+padding: 67px;
+}
+
+.iphon__wrapper{border-radius: 20px;
+    padding: 10px;
+    border: 9px solid orange;
+    background-color: olive;
+    display: flex;
+    gap: 67px;
+    justify-content: center;
+    align-items: center;
+    color: orange;
+    h1{
+        padding: 10px;
+    }
+
+}   
+
+    p{       
+             padding: 10px;
+         max-width: 200%;
+         width: 60%;
+         align-items: center;
+         gap: 20px;
+    }
+
+.car_iphon{
+ padding: 30px;
+
+}
+
+.play-market{
+    display: flex;
+padding: 30px;}
+
+.html{
+    padding: 30px;
+}
+
+.html__wrapper{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 20px;
+    border:  6px solid orange;
+    background-color: royalblue;
+    color: #fff;
+      align-items: center;
+     button{
+        padding: 10px 40px;
+        border-radius: 10px;
+        background-color: green;
+        border: 4px solid gold;
+    }
+    img{
+        max-width: 300px;
+    }
+}
+
+.card_i{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cc{
+    display: flex;
+    gap: 50px;
+ 
+}
+
+.reg{
+max-width: 300;
+img{
+    max-width: 50px;
+}
+
+}
+
+
+.ip__wrapper{
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    a{
+    font-size: 25px;
+    padding: 30px;
+    background-color: grey;
+    border-radius: 20px;
+   color: #000;
+}
+}
